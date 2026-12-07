@@ -1,0 +1,286 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>آفاق التميّز | علوم الصف الثامن - مدرسة ريسوت للبنين</title>
+<style>
+:root{--primary:#0d9488;--primary-dark:#0f766e;--accent:#d97706;--bg:#f1f5f9;--card:#ffffff;--text:#0f172a;--muted:#64748b}
+*{box-sizing:border-box;font-family:'Segoe UI',Tahoma,Arial,sans-serif}
+body{background-color:var(--bg);color:var(--text);margin:0;padding:0}
+header{background:linear-gradient(135deg,var(--primary-dark),var(--primary));color:#fff;padding:2rem 1rem;text-align:center;border-bottom:5px solid var(--accent);box-shadow:0 4px 12px rgba(0,0,0,.1)}
+.badge{background:rgba(255,255,255,.2);padding:.3rem 1rem;border-radius:20px;font-size:.9rem;display:inline-block;margin-bottom:.5rem;font-weight:bold}
+header h1{margin:.3rem 0;font-size:2.2rem;font-weight:800}
+header p{margin:.3rem 0;font-size:1.05rem;opacity:.95}
+.admin-bar{background:rgba(0,0,0,.15);padding:.6rem 1rem;border-radius:10px;display:inline-block;margin-top:.8rem;font-size:.95rem}
+.container{max-width:980px;margin:2rem auto;padding:0 1rem}
+.student-input-box{background:#fff;padding:1.5rem;border-radius:12px;text-align:center;margin-bottom:2rem;box-shadow:0 2px 8px rgba(0,0,0,.06)}
+.student-input-box input{padding:.8rem 1rem;width:100%;max-width:400px;border:2px solid #cbd5e1;border-radius:8px;font-size:1rem;text-align:center}
+.student-input-box input:focus{border-color:var(--primary);outline:none}
+.grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(280px,1fr));gap:1.2rem}
+.card{background:var(--card);border-radius:14px;padding:1.5rem;box-shadow:0 4px 6px -1px rgba(0,0,0,.08);border-top:4px solid var(--primary);display:flex;flex-direction:column;justify-content:space-between}
+.unit-num{color:var(--accent);font-weight:700;font-size:.9rem}
+.card h3{margin:.4rem 0;font-size:1.25rem;color:var(--primary-dark)}
+.card p{color:var(--muted);font-size:.95rem;line-height:1.5}
+.btn-group{display:flex;gap:.5rem;margin-top:1rem}
+.btn{flex:1;background:var(--primary);color:#fff;border:none;padding:.7rem 1rem;border-radius:8px;cursor:pointer;font-weight:700;font-size:.95rem;text-align:center}
+.btn:hover{background:var(--primary-dark)}
+.btn-outline{background:transparent;color:var(--primary-dark);border:2px solid var(--primary)}
+.btn-accent{background:var(--accent)}
+.hidden{display:none}
+.panel-box{background:#fff;padding:2rem;border-radius:14px;box-shadow:0 10px 25px rgba(0,0,0,.08)}
+.quiz-header{display:flex;justify-content:space-between;align-items:center;flex-wrap:wrap;gap:1rem;padding-bottom:1rem;border-bottom:2px solid #f1f5f9}
+.timer{background:#fef3c7;color:#92400e;padding:.4rem 1rem;border-radius:8px;font-weight:800;font-size:1.1rem}
+.diagram-box{text-align:center;margin:1rem auto;padding:1rem;background:#f8fafc;border:1px solid #e2e8f0;border-radius:10px;max-width:460px}
+.option{display:block;width:100%;text-align:right;padding:1rem 1.2rem;margin:.6rem 0;border:2px solid #e2e8f0;border-radius:10px;background:#f8fafc;cursor:pointer;font-size:1.05rem;font-weight:600}
+.option:hover:not(:disabled){background:#f0fdfa;border-color:var(--primary)}
+.option.correct{background:#dcfce7;border-color:#16a34a;color:#15803d}
+.option.wrong{background:#fee2e2;border-color:#dc2626;color:#b91c1c}
+.cert-border{border:10px double var(--accent);padding:2.5rem 1.5rem;text-align:center;background:linear-gradient(to bottom,#fffbeb,#ffffff);border-radius:12px}
+.cert-border h2{color:var(--accent);font-size:2rem;margin:0}
+.cert-border h1{color:var(--primary-dark);font-size:2.2rem;margin:1rem 0;border-bottom:2px dashed #cbd5e1;display:inline-block;padding:0 2rem}
+footer{text-align:center;padding:2rem 1rem;margin-top:3rem;background:#e2e8f0;color:#334155;font-size:.95rem;line-height:1.8}
+.stars{font-size:1.8rem;cursor:pointer;color:#94a3b8}
+.stars span.active{color:#f59e0b}
+@media print{body *{visibility:hidden}.cert-border,.cert-border *{visibility:visible}.cert-border{position:fixed;left:0;top:0;width:100%}}
+</style>
+</head>
+<body>
+
+<header>
+<div class="badge">سلطنة عُمان — مدرسة ريسوت للبنين (5 - 12)</div>
+<h1>مبادرة آفاق التميّز | علوم الصف الثامن</h1>
+<p>الفصل الدراسي الأول — اختبارات تفاعلية مصورة بمؤقت، ملخصات، وشهادة تميّز</p>
+<div class="admin-bar">
+إعداد: <strong>أ. خالد بابكر الخضر</strong> &nbsp;|&nbsp; مدير المدرسة: <strong>أ. محاد جعبوب</strong>
+</div>
+</header>
+
+<div class="container">
+<div id="home-screen">
+<div class="student-input-box">
+<label for="student-name" style="display:block;font-weight:700;margin-bottom:.5rem">أدخل اسمك الثلاثي قبل بدء الاختبار لإصدار شهادة التميز:</label>
+<input type="text" id="student-name" placeholder="مثال: محمد بن عامر بخيت الكثيري ">
+</div>
+
+<h2 style="text-align:center;color:var(--primary-dark);margin-bottom:1.5rem">وحدات الفصل الدراسي الأول (أسئلة وزارية مصوّرة)</h2>
+<div class="grid">
+<div class="card"><div><span class="unit-num">الوحدة الأولى</span><h3>النباتات</h3><p>التمثيل الضوئي، تجربة شدة الضوء، تركيب الورقة، والجذور.</p></div><div class="btn-group"><button class="btn" onclick="startQuiz('u1')">ابدأ الاختبار</button><button class="btn btn-outline" onclick="showSummary('u1')">ملخص</button></div></div>
+<div class="card"><div><span class="unit-num">الوحدة الثانية</span><h3>العناصر والمركبات</h3><p>تركيب الذرة، الجدول الدوري، العناصر، المركبات، والمخاليط.</p></div><div class="btn-group"><button class="btn" onclick="startQuiz('u2')">ابدأ الاختبار</button><button class="btn btn-outline" onclick="showSummary('u2')">ملخص</button></div></div>
+<div class="card"><div><span class="unit-num">الوحدة الثالثة</span><h3>الضوء</h3><p>انتقال الضوء، الانعكاس، الانكسار، المنشور، والألوان.</p></div><div class="btn-group"><button class="btn" onclick="startQuiz('u3')">ابدأ الاختبار</button><button class="btn btn-outline" onclick="showSummary('u3')">ملخص</button></div></div>
+<div class="card"><div><span class="unit-num">الوحدة الرابعة</span><h3>الغذاء والهضم</h3><p>النظام الغذائي المتوازن، أنواع الأسنان، والجهاز الهضمي.</p></div><div class="btn-group"><button class="btn" onclick="startQuiz('u4')">ابدأ الاختبار</button><button class="btn btn-outline" onclick="showSummary('u4')">ملخص</button></div></div>
+<div class="card"><div><span class="unit-num">الوحدة الخامسة</span><h3>تغيرات المادة</h3><p>التغيرات الفيزيائية والكيميائية، التفاعلات، وحفظ الكتلة.</p></div><div class="btn-group"><button class="btn" onclick="startQuiz('u5')">ابدأ الاختبار</button><button class="btn btn-outline" onclick="showSummary('u5')">ملخص</button></div></div>
+<div class="card"><div><span class="unit-num">الوحدة السادسة</span><h3>الحركة وعزم القوة</h3><p>السرعة، التمثيل البياني للمسافة والزمن، وتوازن العارضة.</p></div><div class="btn-group"><button class="btn" onclick="startQuiz('u6')">ابدأ الاختبار</button><button class="btn btn-outline" onclick="showSummary('u6')">ملخص</button></div></div>
+<div class="card" style="border-top-color:var(--accent);grid-column:1/-1"><div><span class="unit-num">مراجعة نهائية</span><h3>الاختبار التجريبي الشامل (أسئلة مصوّرة من الامتحانات النهائية)</h3><p>اختبار شامل يضم أسئلة مختارة بالرسوم التوضيحية من جميع الوحدات الست.</p></div><div class="btn-group"><button class="btn btn-accent" onclick="startQuiz('final')">ابدأ الاختبار الشامل الآن</button></div></div>
+</div>
+</div>
+
+<div id="summary-screen" class="panel-box hidden">
+<h2 id="summary-title" style="color:var(--primary-dark)"></h2>
+<div id="summary-content" style="line-height:1.8;font-size:1.05rem"></div>
+<button class="btn" style="margin-top:1.5rem" onclick="goHome()">العودة للرئيسية</button>
+</div>
+
+<div id="quiz-screen" class="panel-box hidden">
+<div class="quiz-header">
+<div><span id="unit-title" style="font-weight:800;color:var(--primary-dark);font-size:1.1rem"></span><div id="progress-text" style="font-size:.9rem;color:var(--muted)"></div></div>
+<div class="timer">الوقت المتبقي: <span id="time">08:00</span></div>
+</div>
+<div id="diagram-container" class="diagram-box hidden"></div>
+<h3 id="question-text" style="margin:1.2rem 0"></h3>
+<div id="options-container"></div>
+<p id="feedback" style="font-weight:700;margin-top:1rem;font-size:1.05rem"></p>
+</div>
+
+<div id="result-screen" class="panel-box hidden">
+<div class="cert-border">
+<p style="font-weight:700;color:var(--muted);margin:0">سلطنة عُمان — مدرسة ريسوت للبنين (5 - 12)</p>
+<h2>شهادة تميّز وإنجاز</h2>
+<p style="font-size:1.1rem">تُمنح هذه الشهادة من مبادرة <strong>آفاق التميّز</strong> للطالب:</p>
+<h1 id="cert-name"></h1>
+<p style="font-size:1.1rem">لاجتيازه بنجاح اختبار: <strong id="cert-subject"></strong></p>
+<h3 id="cert-score" style="color:var(--primary-dark)"></h3>
+<p style="margin-top:1.5rem;font-size:.95rem">معلّم المادة: <strong>أ. خالد بابكر الخضر</strong> &nbsp;|&nbsp; مدير المدرسة: <strong>أ. محاد جعبوب</strong></p>
+</div>
+<div style="text-align:center;margin-top:1.5rem">
+<button class="btn" onclick="window.print()">طباعة / حفظ الشهادة PDF</button>
+<button class="btn btn-accent" onclick="goHome()">اختبار وحدة أخرى</button>
+</div>
+</div>
+</div>
+
+<footer>
+<div><strong>مبادرة آفاق التميّز — مدرسة ريسوت للبنين (5 - 12)</strong></div>
+<div>إعداد وتصميم: <strong>أ. خالد بابكر الخضر</strong> | مدير المدرسة: <strong>أ. محاد جعبوب</strong></div>
+<div style="margin-top:.8rem">
+<div>قيّم المبادرة وأرسل ملاحظاتك عبر واتساب:</div>
+<div class="stars" id="stars"><span onclick="rate(1)">★</span><span onclick="rate(2)">★</span><span onclick="rate(3)">★</span><span onclick="rate(4)">★</span><span onclick="rate(5)">★</span></div>
+</div>
+</footer>
+
+<script>
+const WHATSAPP_NUMBER = "96891836042";
+
+const diagrams = {
+  bubbles: `<svg width="320" height="170" viewBox="0 0 320 170"><line x1="40" y1="140" x2="300" y2="140" stroke="#334155" stroke-width="2"/><line x1="40" y1="140" x2="40" y2="15" stroke="#334155" stroke-width="2"/><text x="15" y="80" font-size="11" fill="#334155" transform="rotate(-90 15,80)">فقاعات الغاز</text><rect x="60" y="110" width="35" height="30" fill="#0d9488"/><text x="72" y="158" font-size="13" font-weight="bold">A</text><rect x="120" y="85" width="35" height="55" fill="#0d9488"/><text x="132" y="158" font-size="13" font-weight="bold">B</text><rect x="180" y="60" width="35" height="80" fill="#0d9488"/><text x="192" y="158" font-size="13" font-weight="bold">C</text><rect x="240" y="25" width="35" height="115" fill="#d97706"/><text x="252" y="158" font-size="13" font-weight="bold">D</text></svg>`,
+  plant: `<svg width="260" height="180" viewBox="0 0 260 180"><line x1="110" y1="20" x2="110" y2="135" stroke="#15803d" stroke-width="6"/><ellipse cx="80" cy="50" rx="28" ry="12" fill="#22c55e"/><ellipse cx="140" cy="70" rx="28" ry="12" fill="#22c55e"/><circle cx="110" cy="18" r="10" fill="#f59e0b"/><path d="M110 135 L85 165 M110 135 L110 170 M110 135 L135 165" stroke="#92400e" stroke-width="3"/><text x="165" y="22" font-size="12" font-weight="bold">1 (الزهرة)</text><text x="175" y="74" font-size="12" font-weight="bold">2 (الورقة)</text><text x="130" y="110" font-size="12" font-weight="bold">4 (الساق)</text><text x="150" y="160" font-size="12" font-weight="bold" fill="#d97706">5 (الجذور)</text></svg>`,
+  atom: `<svg width="240" height="170" viewBox="0 0 240 170"><circle cx="120" cy="85" r="40" fill="none" stroke="#94a3b8" stroke-width="1.5"/><circle cx="120" cy="85" r="68" fill="none" stroke="#94a3b8" stroke-width="1.5"/><circle cx="115" cy="80" r="8" fill="#dc2626"/><circle cx="126" cy="83" r="8" fill="#64748b"/><circle cx="118" cy="91" r="8" fill="#dc2626"/><circle cx="120" cy="45" r="5" fill="#0d9488"/><circle cx="120" cy="125" r="5" fill="#0d9488"/><circle cx="52" cy="85" r="5" fill="#0d9488"/><circle cx="188" cy="85" r="5" fill="#0d9488"/><line x1="115" y1="80" x2="35" y2="40" stroke="#dc2626" stroke-width="2"/><text x="15" y="38" font-size="14" font-weight="bold" fill="#dc2626">X (+)</text><line x1="126" y1="83" x2="35" y2="120" stroke="#475569" stroke-width="2"/><text x="15" y="125" font-size="14" font-weight="bold" fill="#475569">Y (0)</text></svg>`,
+  mixture: `<svg width="300" height="130" viewBox="0 0 300 130"><rect x="10" y="10" width="130" height="90" fill="#fff" stroke="#334155" stroke-width="2"/><circle cx="40" cy="35" r="8" fill="#334155"/><circle cx="52" cy="35" r="8" fill="#cbd5e1" stroke="#334155"/><circle cx="85" cy="65" r="8" fill="#334155"/><circle cx="97" cy="65" r="8" fill="#cbd5e1" stroke="#334155"/><text x="70" y="120" font-size="14" font-weight="bold">A</text><rect x="160" y="10" width="130" height="90" fill="#fff" stroke="#334155" stroke-width="2"/><circle cx="185" cy="35" r="8" fill="#334155"/><circle cx="197" cy="35" r="8" fill="#cbd5e1" stroke="#334155"/><circle cx="240" cy="40" r="8" fill="#fff" stroke="#334155"/><circle cx="220" cy="75" r="8" fill="#fff" stroke="#334155"/><text x="220" y="120" font-size="14" font-weight="bold">B</text></svg>`,
+  reflection: `<svg width="280" height="160" viewBox="0 0 280 160"><line x1="40" y1="130" x2="240" y2="130" stroke="#334155" stroke-width="4"/><line x1="140" y1="20" x2="140" y2="130" stroke="#64748b" stroke-dasharray="5,5" stroke-width="2"/><line x1="60" y1="40" x2="140" y2="130" stroke="#dc2626" stroke-width="2.5"/><line x1="140" y1="130" x2="220" y2="40" stroke="#0d9488" stroke-width="2.5"/><text x="50" y="35" font-weight="bold">B</text><text x="222" y="35" font-weight="bold" fill="#0d9488">A</text><text x="95" y="120" font-size="13" font-weight="bold">1</text><text x="125" y="95" font-size="13" font-weight="bold" fill="#dc2626">2</text><text x="148" y="95" font-size="13" font-weight="bold">3</text><text x="178" y="120" font-size="13" font-weight="bold">4</text></svg>`,
+  colors: `<svg width="260" height="160" viewBox="0 0 260 160"><circle cx="130" cy="60" r="45" fill="#22c55e" fill-opacity="0.7"/><circle cx="105" cy="100" r="45" fill="#ef4444" fill-opacity="0.7"/><circle cx="155" cy="100" r="45" fill="#3b82f6" fill-opacity="0.7"/><text x="123" y="88" font-size="16" font-weight="bold" fill="#0f172a">س</text><text x="115" y="25" font-size="12" font-weight="bold">أخضر</text><text x="45" y="135" font-size="12" font-weight="bold">أحمر</text><text x="190" y="135" font-size="12" font-weight="bold">أزرق</text></svg>`,
+  teeth: `<svg width="260" height="140" viewBox="0 0 260 140"><path d="M40 30 Q65 20 90 30 L85 95 L72 75 L65 95 L58 75 L45 95 Z" fill="#fef3c7" stroke="#334155" stroke-width="2"/><text x="60" y="125" font-weight="bold">A (ضرس)</text><path d="M160 30 L195 30 L185 95 L170 95 Z" fill="#fef3c7" stroke="#334155" stroke-width="2"/><text x="165" y="125" font-weight="bold">B (قاطع)</text></svg>`,
+  seesaw: `<svg width="320" height="150" viewBox="0 0 320 150"><polygon points="160,80 145,125 175,125" fill="#334155"/><line x1="40" y1="80" x2="280" y2="80" stroke="#b45309" stroke-width="6"/><rect x="55" y="45" width="25" height="35" fill="#0d9488"/><text x="48" y="115" font-weight="bold" fill="#0d9488">50 N</text><text x="95" y="70" font-weight="bold">1.5 m</text><rect x="225" y="45" width="25" height="35" fill="#dc2626"/><text x="232" y="115" font-weight="bold" fill="#dc2626">F</text><text x="190" y="70" font-weight="bold">1 m</text></svg>`
+};
+
+const summaries = {
+  u1: { title: "ملخص الوحدة الأولى: النباتات", text: "<ul><li><strong>التمثيل الضوئي:</strong> ثاني أكسيد الكربون + ماء &larr; جلوكوز + أكسجين (بوجود الضوء والكلوروفيل).</li><li><strong>النسيج الوسطي العمادي:</strong> تقوم خلاياه بأغلب عملية التمثيل الضوئي لاحتوائها على عدد كبير من البلاستيدات الخضراء.</li><li><strong>الجذور والشعيرات الجذرية:</strong> تمتص الماء والأملاح المعدنية وتثبت النبات، وتنقل أوعية الخشب الماء للأوراق.</li></ul>" },
+  u2: { title: "ملخص الوحدة الثانية: العناصر والمركبات", text: "<ul><li><strong>الذرة:</strong> تتكون من نواة موجبة (بروتونات + ونيوترونات متعادلة) وتدور حولها إلكترونات سالبة (-).</li><li><strong>العدد الكتلي:</strong> مجموع عدد البروتونات + النيوترونات.</li><li><strong>المركب والمخلوط:</strong> المركب يتكون من اتحاد عنصرين أو أكثر كيميائيًا، بينما المخلوط مواد غير متحدة كيميائيًا.</li></ul>" },
+  u3: { title: "ملخص الوحدة الثالثة: الضوء", text: "<ul><li><strong>الانعكاس:</strong> ارتداد الضوء عن سطح أملس، وفيه زاوية السقوط = زاوية الانعكاس.</li><li><strong>الانكسار:</strong> انحراف الضوء عن مساره عند انتقاله بين وسطين شفافين مختلفين.</li><li><strong>الألوان:</strong> خلط الألوان الأساسية (الأحمر + الأخضر + الأزرق) يعطي الضوء الأبيض.</li></ul>" },
+  u4: { title: "ملخص الوحدة الرابعة: الغذاء والهضم", text: "<ul><li><strong>المجموعات الغذائية:</strong> الكربوهيدرات (الطاقة)، البروتينات (النمو وبناء الخلايا)، الدهون، الفيتامينات، الأملاح، الماء، والألياف.</li><li><strong>الأسنان:</strong> القواطع لتقطيع الطعام، والأضراس لطحن الطعام وسحقه.</li></ul>" },
+  u5: { title: "ملخص الوحدة الخامسة: تغيرات المادة", text: "<ul><li><strong>التغير الفيزيائي:</strong> تغير في الشكل أو الحالة دون تكون مادة جديدة (مثل الانصهار).</li><li><strong>التفاعل الكيميائي:</strong> تتكون فيه مواد جديدة، ويُستدل عليه بتصاعد غاز أو تكون راسب أو تغير اللون.</li><li><strong>قانون حفظ الكتلة:</strong> كتلة المواد المتفاعلة تساوي كتلة المواد الناتجة في النظام المغلق.</li></ul>" },
+  u6: { title: "ملخص الوحدة السادسة: الحركة وعزم القوة", text: "<ul><li><strong>السرعة:</strong> المسافة المقطوعة خلال وحدة الزمن (السرعة = المسافة &divide; الزمن) ووحدتها m/s.</li><li><strong>عزم الدوران:</strong> يعتمد على مقدار القوة والمسافة العمودية من المحور (العزم = القوة &times; المسافة).</li></ul>" }
+};
+
+const quizzes = {
+  u1: { title: "الوحدة الأولى: النباتات", questions: [
+    { q: "إحدى المواد الآتية ينتجها النبات من خلال عملية التمثيل الضوئي وهي:", options: ["الماء", "الجلوكوز", "الهيدروجين", "الكلوروفيل"], answer: 1 },
+    { q: "يوضح الشكل نتائج استقصاء تأثير شدة الضوء على التمثيل الضوئي. رمز التجربة التي استُخدم فيها أكبر عدد من المصابيح هو:", svg: "bubbles", options: ["A", "B", "C", "D"], answer: 3 },
+    { q: "يوضح الشكل أجزاء النبات. ما رقم الجزء المسؤول عن امتصاص الماء والأملاح من التربة؟", svg: "plant", options: ["1 (الزهرة)", "2 (الورقة)", "4 (الساق)", "5 (الجذور)"], answer: 3 },
+    { q: "ما الدور الرئيسي للأنسجة الوعائية الخشبية في النباتات؟", options: ["صنع الجلوكوز", "نقل الماء والأملاح المعدنية", "تبادل الغازات", "منع تبخر الماء"], answer: 1 }
+  ]},
+  u2: { title: "الوحدة الثانية: العناصر والمركبات", questions: [
+    { q: "يوضح الشكل تركيب ذرة الكربون. إذا علمت أن (X) يحمل شحنة موجبة، فماذا يمثل الجسيم (Y) داخل النواة؟", svg: "atom", options: ["إلكترون", "نيوترون", "أيون", "جزيء"], answer: 1 },
+    { q: "إذا كان عدد الإلكترونات في العنصر (X) يساوي 5، وعدد النيوترونات يساوي 6، فإن العدد الكتلي يساوي:", options: ["5", "6", "11", "30"], answer: 2 },
+    { q: "يمثل الشكل جسيمات في الصندوقين (A) و (B). رمز الصندوق الذي يمثل جزيئات المخلوط هو:", svg: "mixture", options: ["الصندوق A فقط", "الصندوق B فقط", "كلا الصندوقين", "لا يوجد مخلوط"], answer: 1 },
+    { q: "ما الصيغة الكيميائية لمركب كبريتات البوتاسيوم؟", options: ["K2SO4", "CaCO3", "NaF", "Li2O"], answer: 0 }
+  ]},
+  u3: { title: "الوحدة الثالثة: الضوء", questions: [
+    { q: "يوضح الشكل انعكاس ضوء على مرآة. ما الرقم الذي يشير إلى زاوية السقوط؟", svg: "reflection", options: ["1", "2", "3", "4"], answer: 1 },
+    { q: "في الشكل المقابل، ما الاسم الذي يطلق على الشعاع المشار إليه بالرمز (A)؟", svg: "reflection", options: ["الشعاع الساقط", "العمود المقام", "الشعاع المنعكس", "الشعاع المنكسر"], answer: 2 },
+    { q: "يوضح الشكل تجربة تجميع الألوان الأساسية. تنبأ بلون الضوء الناتج عند النقطة (س) إذا تم إطفاء الضوء الأزرق:", svg: "colors", options: ["أبيض", "أصفر", "أسود", "بنفسجي"], answer: 1 },
+    { q: "أي من الأجسام التالية يُعتبر مصدرًا مضيئًا للضوء؟", options: ["القمر", "المرآة", "لهب الشمعة", "كتاب أبيض"], answer: 2 }
+  ]},
+  u4: { title: "الوحدة الرابعة: الغذاء والهضم", questions: [
+    { q: "يوضح الشكل بعض أنواع الأسنان لدى الإنسان. ما وظيفة السن في الصورة (A)؟", svg: "teeth", options: ["تقطيع الطعام", "طحن الطعام وسحقه", "تمزيق اللحوم", "إفراز اللعاب"], answer: 1 },
+    { q: "نقص البروتينات في النظام الغذائي للطالب يؤدي إلى:", options: ["عدم نمو الجسم وبناء الخلايا بشكل سليم", "الإصابة بالإمساك فقط", "زيادة الوزن المفرطة", "تحسن الرؤية الليلية"], answer: 0 },
+    { q: "أي الأعضاء التالية يمر فيه الطعام من الفم إلى المعدة دون أن تحدث فيه عملية هضم؟", options: ["الأمعاء الدقيقة", "المريء", "الفم", "المعدة"], answer: 1 },
+    { q: "عدم تناول الألياف الغذائية بشكل كافٍ يعرض الإنسان للإصابة بـ:", options: ["الكساح", "الإمساك", "الاسقربوط", "فقر الدم"], answer: 1 }
+  ]},
+  u5: { title: "الوحدة الخامسة: تغيرات المادة", questions: [
+    { q: "وضعت طالبة قطعة شوكولاتة على يدها فلاحظت أنها بدأت بالانصهار. يُعد هذا التغير:", options: ["تغيرًا كيميائيًا لتغير طعمها", "تغيرًا فيزيائيًا لعدم تكون مادة جديدة", "تفاعل احتراق", "تغيرًا ينتج عنه غاز"], answer: 1 },
+    { q: "عند تفاعل كربونات الكالسيوم مع حمض الهيدروكلوريك يتصاعد غاز يعكر ماء الجير هو:", options: ["غاز الأكسجين", "غاز الهيدروجين", "غاز ثاني أكسيد الكربون", "غاز النيتروجين"], answer: 2 },
+    { q: "أجرى طالب تفاعلًا كيميائيًا في دورق مغلق وكانت كتلة المواد المتفاعلة 200g، فإن كتلة المواد الناتجة تساوي:", options: ["150g", "200g", "50g", "250g"], answer: 1 },
+    { q: "أي الطرق التالية تمنع صدأ مسمار الحديد؟", options: ["وضعه في ماء مالح", "طلاء المسمار أو تغطيته بطبقة زيت", "تعريضه للهواء الرطب", "تقطيعه إلى أجزاء"], answer: 1 }
+  ]},
+  u6: { title: "الوحدة السادسة: الحركة وعزم القوة", questions: [
+    { q: "يوضح الشكل حالة توازن للعارضة. احسب مقدار القوة (F) التي تجعل العارضة متوازنة:", svg: "seesaw", options: ["50 N", "75 N", "100 N", "25 N"], answer: 1 },
+    { q: "تتحرك سيارة بسرعة 140 m/s في زمن قدره 30 ثانية. ما المسافة التي قطعتها السيارة؟", options: ["420 m", "4200 m", "170 m", "4.6 m"], answer: 1 },
+    { q: "التعريف الصحيح للسرعة هو:", options: ["القوة المؤثرة على المسافة", "المسافة المقطوعة خلال وحدة الزمن", "القوة مضروبة في الزمن", "المسافة مقسومة على القوة"], answer: 1 },
+    { q: "يعتمد عزم دوران القوة على عاملين هما:", options: ["السرعة والزمن", "مقدار القوة والمسافة من المحور", "الكتلة والحجم", "المسافة والسرعة"], answer: 1 }
+  ]}
+};
+
+quizzes.final = {
+  title: "الاختبار التجريبي الشامل - علوم الصف الثامن",
+  questions: [
+    quizzes.u1.questions[1], quizzes.u1.questions[2],
+    quizzes.u2.questions[0], quizzes.u2.questions[2],
+    quizzes.u3.questions[0], quizzes.u3.questions[2],
+    quizzes.u4.questions[0], quizzes.u4.questions[2],
+    quizzes.u5.questions[0], quizzes.u5.questions[2],
+    quizzes.u6.questions[0], quizzes.u6.questions[1]
+  ]
+};
+
+let currentQuiz=null,currentQ=0,score=0,timerInterval;
+
+function goHome(){
+  clearInterval(timerInterval);
+  document.getElementById('summary-screen').classList.add('hidden');
+  document.getElementById('quiz-screen').classList.add('hidden');
+  document.getElementById('result-screen').classList.add('hidden');
+  document.getElementById('home-screen').classList.remove('hidden');
+}
+
+function showSummary(k){
+  document.getElementById('home-screen').classList.add('hidden');
+  document.getElementById('summary-screen').classList.remove('hidden');
+  document.getElementById('summary-title').innerText=summaries[k].title;
+  document.getElementById('summary-content').innerHTML=summaries[k].text;
+}
+
+function startQuiz(k){
+  const n=document.getElementById('student-name').value.trim();
+  if(!n){alert("يرجى كتابة اسمك الثلاثي أولاً ليتم طباعته في شهادة التميز.");document.getElementById('student-name').focus();return;}
+  currentQuiz=quizzes[k];currentQ=0;score=0;
+  document.getElementById('home-screen').classList.add('hidden');
+  document.getElementById('quiz-screen').classList.remove('hidden');
+  document.getElementById('unit-title').innerText=currentQuiz.title;
+  startTimer(480);
+  showQuestion();
+}
+
+function showQuestion(){
+  const q=currentQuiz.questions[currentQ];
+  document.getElementById('progress-text').innerText=`السؤال ${currentQ+1} من ${currentQuiz.questions.length}`;
+  document.getElementById('question-text').innerText=q.q;
+  document.getElementById('feedback').innerText="";
+  const diagBox=document.getElementById('diagram-container');
+  if(q.svg && diagrams[q.svg]){
+    diagBox.innerHTML=diagrams[q.svg];
+    diagBox.classList.remove('hidden');
+  }else{
+    diagBox.innerHTML="";
+    diagBox.classList.add('hidden');
+  }
+  const c=document.getElementById('options-container');
+  c.innerHTML="";
+  q.options.forEach((o,i)=>{
+    const b=document.createElement('button');
+    b.className='option';
+    b.innerText=o;
+    b.onclick=()=>checkAnswer(i,b);
+    c.appendChild(b);
+  });
+}
+
+function checkAnswer(s,btn){
+  const q=currentQuiz.questions[currentQ];
+  const all=document.querySelectorAll('.option');
+  all.forEach(b=>b.disabled=true);
+  const f=document.getElementById('feedback');
+  if(s===q.answer){
+    score++;btn.classList.add('correct');f.style.color="#15803d";f.innerText="إجابة صحيحة! أحسنت يا بطل.";
+  }else{
+    btn.classList.add('wrong');all[q.answer].classList.add('correct');f.style.color="#b91c1c";f.innerText=`إجابة خاطئة. الإجابة الصحيحة هي: ${q.options[q.answer]}`;
+  }
+  setTimeout(()=>{currentQ++;if(currentQ<currentQuiz.questions.length)showQuestion();else finishQuiz();},1500);
+}
+
+function startTimer(d){
+  let t=d;
+  timerInterval=setInterval(()=>{
+    let m=Math.floor(t/60),s=t%60;
+    document.getElementById('time').innerText=`${m<10?'0':''}${m}:${s<10?'0':''}${s}`;
+    if(--t<0)finishQuiz();
+  },1000);
+}
+
+function finishQuiz(){
+  clearInterval(timerInterval);
+  document.getElementById('quiz-screen').classList.add('hidden');
+  document.getElementById('result-screen').classList.remove('hidden');
+  document.getElementById('cert-name').innerText=document.getElementById('student-name').value;
+  document.getElementById('cert-subject').innerText=currentQuiz.title;
+  document.getElementById('cert-score').innerText=`الدرجة المحققة: ${score} من ${currentQuiz.questions.length}`;
+}
+
+function rate(c){
+  document.querySelectorAll('#stars span').forEach((s,i)=>s.classList.toggle('active',i<c));
+  const m=encodeURIComponent(`السلام عليكم أ. خالد، أقيّم مبادرة آفاق التميّز (علوم الصف الثامن - مدرسة ريسوت) بـ ${c} نجوم.`);
+  window.open(`https://wa.me/${WHATSAPP_NUMBER}?text=${m}`,'_blank');
+}
+</script>
+
+</body>
+</html>
